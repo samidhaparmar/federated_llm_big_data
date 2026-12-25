@@ -5,6 +5,7 @@ This course project studies whether features proposed by a **local LLM** and sel
 ## Week 1 deliverables
 
 - [Frozen experiment protocol](docs/experiment_protocol.md): research question, cohort, lender list, fields, splits, comparisons, metrics, and privacy scope.
+- [Whole-project workflow diagram](docs/workflow.md): data, client, feature-selection, and evaluation stages.
 - [Week 1 audit summary](docs/week1_audit_summary.md): final cohort counts, field decisions, and limitations.
 - [Notebook 01](notebooks/01_hmda_protocol_audit.ipynb): verifies LEIs and fetches preliminary aggregate counts.
 - [Notebook 02](notebooks/02_hmda_loan_level_audit.ipynb): downloads and hashes loan-level files, applies cohort filters, and audits fields.
