@@ -1,0 +1,2418 @@
+{
+  "created_at_utc": "2026-12-25T13:31:36.591538+00:00",
+  "source_manifest": "data/metadata/loan_level_source_manifest.json",
+  "cohort_definition": {
+    "activity_year": 2024,
+    "state_code": "CA",
+    "loan_purpose": "1",
+    "action_taken_in": [
+      "1",
+      "2",
+      "3"
+    ],
+    "lien_status": "1",
+    "occupancy_type": "1",
+    "derived_dwelling_category": "Single Family (1-4 Units):Site-Built"
+  },
+  "filter_counts": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "stage": "downloaded: CA, purchase, actions 1/2/3",
+      "approved": 33889,
+      "denied": 3678,
+      "total": 37567,
+      "denial_rate": 0.0979
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "stage": "first lien",
+      "approved": 33567,
+      "denied": 3620,
+      "total": 37187,
+      "denial_rate": 0.0973
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "stage": "principal residence",
+      "approved": 31481,
+      "denied": 3233,
+      "total": 34714,
+      "denial_rate": 0.0931
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "stage": "single-family site-built",
+      "approved": 30914,
+      "denied": 3131,
+      "total": 34045,
+      "denial_rate": 0.092
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "stage": "downloaded: CA, purchase, actions 1/2/3",
+      "approved": 17642,
+      "denied": 2878,
+      "total": 20520,
+      "denial_rate": 0.1403
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "stage": "first lien",
+      "approved": 17566,
+      "denied": 2856,
+      "total": 20422,
+      "denial_rate": 0.1398
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "stage": "principal residence",
+      "approved": 15977,
+      "denied": 2548,
+      "total": 18525,
+      "denial_rate": 0.1375
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "stage": "single-family site-built",
+      "approved": 15848,
+      "denied": 2496,
+      "total": 18344,
+      "denial_rate": 0.1361
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "stage": "downloaded: CA, purchase, actions 1/2/3",
+      "approved": 7095,
+      "denied": 793,
+      "total": 7888,
+      "denial_rate": 0.1005
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "stage": "first lien",
+      "approved": 7083,
+      "denied": 792,
+      "total": 7875,
+      "denial_rate": 0.1006
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "stage": "principal residence",
+      "approved": 5790,
+      "denied": 665,
+      "total": 6455,
+      "denial_rate": 0.103
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "stage": "single-family site-built",
+      "approved": 5789,
+      "denied": 661,
+      "total": 6450,
+      "denial_rate": 0.1025
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "stage": "downloaded: CA, purchase, actions 1/2/3",
+      "approved": 5158,
+      "denied": 758,
+      "total": 5916,
+      "denial_rate": 0.1281
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "stage": "first lien",
+      "approved": 5158,
+      "denied": 758,
+      "total": 5916,
+      "denial_rate": 0.1281
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "stage": "principal residence",
+      "approved": 4667,
+      "denied": 653,
+      "total": 5320,
+      "denial_rate": 0.1227
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "stage": "single-family site-built",
+      "approved": 4666,
+      "denied": 649,
+      "total": 5315,
+      "denial_rate": 0.1221
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "stage": "downloaded: CA, purchase, actions 1/2/3",
+      "approved": 5247,
+      "denied": 1241,
+      "total": 6488,
+      "denial_rate": 0.1913
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "stage": "first lien",
+      "approved": 4890,
+      "denied": 778,
+      "total": 5668,
+      "denial_rate": 0.1373
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "stage": "principal residence",
+      "approved": 4461,
+      "denied": 650,
+      "total": 5111,
+      "denial_rate": 0.1272
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "stage": "single-family site-built",
+      "approved": 4460,
+      "denied": 648,
+      "total": 5108,
+      "denial_rate": 0.1269
+    }
+  ],
+  "strict_cohort_counts": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "rows": 34045,
+      "approved": 30914,
+      "denied": 3131,
+      "cohort_path": "data/processed/cohort/549300HW662MN1WU8550.parquet",
+      "sha256": "2645099e7f597462beaefa13f481fc79bff5e9bb9db9ca4a97ab633710303d4b"
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "rows": 18344,
+      "approved": 15848,
+      "denied": 2496,
+      "cohort_path": "data/processed/cohort/549300FGXN1K3HLB1R50.parquet",
+      "sha256": "f7de64256ac0df5bd6a1c534e69acaf268295ac59d3aed1a6070db7350131174"
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "rows": 6450,
+      "approved": 5789,
+      "denied": 661,
+      "cohort_path": "data/processed/cohort/7H6GLXDRUGQFU57RNE97.parquet",
+      "sha256": "52f27201eb8527c5eb56b16b7f16e52e32cd4edd7b602ccdb99c266273eab1a2"
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "rows": 5315,
+      "approved": 4666,
+      "denied": 649,
+      "cohort_path": "data/processed/cohort/KB1H1DSPRFMYMCUFXT09.parquet",
+      "sha256": "4e076b167fa64d5f9d9d7bb745e2cd56acb6406165f50859bbf4c286f66155fb"
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "rows": 5108,
+      "approved": 4460,
+      "denied": 648,
+      "cohort_path": "data/processed/cohort/B4TYDEB6GKMZO031MB27.parquet",
+      "sha256": "3fed8b3fd47542780441197706ec97ef446e4d2ac1e737648ad5cb42f8d9cf4f"
+    }
+  ],
+  "field_audit": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_amount",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 285,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "765000.0": 865,
+        "405000.0": 751,
+        "505000.0": 725,
+        "455000.0": 714,
+        "425000.0": 692
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "income",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1080,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "130": 262,
+        "120": 261,
+        "140": 245,
+        "115": 242,
+        "125": 239
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_type",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 22758,
+        "2": 8685,
+        "3": 2562,
+        "4": 40
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "preapproval",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "total_units",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 33254,
+        "2": 524,
+        "3": 147,
+        "4": 120
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "property_value",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 389,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "525000": 621,
+        "455000": 617,
+        "515000": 584,
+        "655000": 579,
+        "425000": 575
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_to_value_ratio",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 7283,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "96.5": 6032,
+        "80": 5414,
+        "95": 3968,
+        "90": 2026,
+        "100": 1867
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "debt_to_income_ratio",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 19,
+      "numeric_parse_rate_nonmissing": 0.6146,
+      "top_nonmissing_values": {
+        "50%-60%": 5581,
+        "49": 3528,
+        "30%-<36%": 3376,
+        "20%-<30%": 2397,
+        "48": 2123
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_term",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 17,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "360": 33624,
+        "180": 321,
+        "240": 43,
+        "120": 27,
+        "348": 8
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "conforming_loan_limit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 0.0,
+      "top_nonmissing_values": {
+        "C": 32048,
+        "NC": 1997
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "open-end_line_of_credit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "business_or_commercial_purpose",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "submission_of_application",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "negative_amortization",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "interest_only_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34019,
+        "1": 26
+      }
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "balloon_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 34045
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_amount",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 231,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "765000.0": 579,
+        "505000.0": 370,
+        "605000.0": 364,
+        "405000.0": 357,
+        "455000.0": 309
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "income",
+      "present": true,
+      "missing_rate": 0.0007,
+      "distinct_nonmissing": 840,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "120": 122,
+        "135": 121,
+        "140": 120,
+        "145": 117,
+        "130": 113
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_type",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 3,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 14617,
+        "2": 2946,
+        "3": 781
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "preapproval",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 16596,
+        "1": 1748
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "total_units",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 17874,
+        "2": 322,
+        "3": 91,
+        "4": 57
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "property_value",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 321,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "655000": 298,
+        "605000": 270,
+        "805000": 266,
+        "555000": 264,
+        "525000": 262
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_to_value_ratio",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1919,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "80": 3280,
+        "95": 2370,
+        "96.5": 1936,
+        "90": 1420,
+        "75": 922
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "debt_to_income_ratio",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 19,
+      "numeric_parse_rate_nonmissing": 0.659,
+      "top_nonmissing_values": {
+        "49": 1972,
+        "30%-<36%": 1940,
+        "50%-60%": 1791,
+        "20%-<30%": 1481,
+        "48": 1255
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_term",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 24,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "360": 18028,
+        "180": 197,
+        "240": 62,
+        "300": 21,
+        "120": 11
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "conforming_loan_limit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 0.0,
+      "top_nonmissing_values": {
+        "C": 17286,
+        "NC": 1058
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "open-end_line_of_credit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 18344
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "business_or_commercial_purpose",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 18344
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "submission_of_application",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 15742,
+        "1": 2602
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "negative_amortization",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 18344
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "interest_only_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 18343,
+        "1": 1
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "balloon_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 18344
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_amount",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 366,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "765000.0": 165,
+        "505000.0": 162,
+        "605000.0": 116,
+        "405000.0": 104,
+        "305000.0": 100
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "income",
+      "present": true,
+      "missing_rate": 0.0302,
+      "distinct_nonmissing": 913,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "130": 42,
+        "0": 42,
+        "150": 39,
+        "160": 38,
+        "195": 37
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_type",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 3,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 6289,
+        "2": 95,
+        "3": 66
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "preapproval",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6331,
+        "1": 119
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "total_units",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 6318,
+        "2": 94,
+        "4": 23,
+        "3": 15
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "property_value",
+      "present": true,
+      "missing_rate": 0.0053,
+      "distinct_nonmissing": 467,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "465000": 70,
+        "825000": 68,
+        "755000": 68,
+        "725000": 67,
+        "705000": 67
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_to_value_ratio",
+      "present": true,
+      "missing_rate": 0.0144,
+      "distinct_nonmissing": 768,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "80": 1630,
+        "95": 621,
+        "75": 378,
+        "90": 369,
+        "85": 249
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "debt_to_income_ratio",
+      "present": true,
+      "missing_rate": 0.0073,
+      "distinct_nonmissing": 19,
+      "numeric_parse_rate_nonmissing": 0.6712,
+      "top_nonmissing_values": {
+        "30%-<36%": 936,
+        "20%-<30%": 635,
+        "49": 612,
+        "42": 368,
+        "48": 365
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_term",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 60,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "360": 6178,
+        "180": 134,
+        "240": 17,
+        "480": 15,
+        "120": 10
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "conforming_loan_limit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 0.0,
+      "top_nonmissing_values": {
+        "C": 4922,
+        "NC": 1528
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "open-end_line_of_credit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6444,
+        "1": 6
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "business_or_commercial_purpose",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6437,
+        "1": 13
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "submission_of_application",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 4885,
+        "2": 1565
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "negative_amortization",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6450
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "interest_only_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6322,
+        "1": 128
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "balloon_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 6442,
+        "1": 8
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_amount",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 393,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1005000.0": 161,
+        "765000.0": 100,
+        "805000.0": 83,
+        "1205000.0": 78,
+        "2005000.0": 72
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "income",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1160,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "0": 26,
+        "360": 22,
+        "150": 22,
+        "225": 19,
+        "100": 19
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_type",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 3,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 5234,
+        "2": 53,
+        "3": 28
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "preapproval",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5315
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "total_units",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 5246,
+        "2": 56,
+        "3": 9,
+        "4": 4
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "property_value",
+      "present": true,
+      "missing_rate": 0.0115,
+      "distinct_nonmissing": 543,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1605000": 56,
+        "1705000": 53,
+        "1555000": 52,
+        "1805000": 51,
+        "1505000": 49
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_to_value_ratio",
+      "present": true,
+      "missing_rate": 0.0115,
+      "distinct_nonmissing": 1942,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "80": 1456,
+        "75": 465,
+        "70": 463,
+        "60": 153,
+        "95": 89
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "debt_to_income_ratio",
+      "present": true,
+      "missing_rate": 0.0013,
+      "distinct_nonmissing": 19,
+      "numeric_parse_rate_nonmissing": 0.607,
+      "top_nonmissing_values": {
+        "30%-<36%": 892,
+        "20%-<30%": 635,
+        "42": 427,
+        "41": 333,
+        "40": 318
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_term",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 54,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "360": 5139,
+        "180": 68,
+        "240": 33,
+        "120": 15,
+        "214": 3
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "conforming_loan_limit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 0.0,
+      "top_nonmissing_values": {
+        "C": 2742,
+        "NC": 2573
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "open-end_line_of_credit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5315
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "business_or_commercial_purpose",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5315
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "submission_of_application",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 5315
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "negative_amortization",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5315
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "interest_only_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5235,
+        "1": 80
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "balloon_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5315
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_amount",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 367,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1005000.0": 153,
+        "505000.0": 83,
+        "1205000.0": 77,
+        "805000.0": 73,
+        "405000.0": 61
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "income",
+      "present": true,
+      "missing_rate": 0.0106,
+      "distinct_nonmissing": 992,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "250": 26,
+        "130": 21,
+        "96": 19,
+        "87": 19,
+        "323": 19
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_type",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 3,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 5044,
+        "2": 60,
+        "3": 4
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "preapproval",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 3934,
+        "1": 1174
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "total_units",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 4,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 4991,
+        "2": 71,
+        "3": 24,
+        "4": 22
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "property_value",
+      "present": true,
+      "missing_rate": 0.0176,
+      "distinct_nonmissing": 521,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1605000": 53,
+        "1505000": 50,
+        "1555000": 44,
+        "1255000": 44,
+        "1805000": 43
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_to_value_ratio",
+      "present": true,
+      "missing_rate": 0.0176,
+      "distinct_nonmissing": 1782,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "80": 1468,
+        "75": 280,
+        "70": 266,
+        "95": 124,
+        "97": 106
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "debt_to_income_ratio",
+      "present": true,
+      "missing_rate": 0.0002,
+      "distinct_nonmissing": 19,
+      "numeric_parse_rate_nonmissing": 0.6352,
+      "top_nonmissing_values": {
+        "30%-<36%": 863,
+        "20%-<30%": 506,
+        "42": 430,
+        "44": 404,
+        "43": 378
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_term",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 87,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "360": 4836,
+        "180": 148,
+        "240": 9,
+        "204": 8,
+        "120": 7
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "conforming_loan_limit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 0.0,
+      "top_nonmissing_values": {
+        "C": 2928,
+        "NC": 2180
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "open-end_line_of_credit",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 4797,
+        "1": 311
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "business_or_commercial_purpose",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5021,
+        "1": 87
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "submission_of_application",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "1": 5019,
+        "2": 89
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "negative_amortization",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 1,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5108
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "interest_only_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 4788,
+        "1": 320
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "balloon_payment",
+      "present": true,
+      "missing_rate": 0.0,
+      "distinct_nonmissing": 2,
+      "numeric_parse_rate_nonmissing": 1.0,
+      "top_nonmissing_values": {
+        "2": 5006,
+        "1": 102
+      }
+    }
+  ],
+  "missingness_by_outcome": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_amount",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_amount",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "income",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "income",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_type",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_type",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "preapproval",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "preapproval",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "total_units",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "total_units",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "property_value",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "property_value",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_to_value_ratio",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_to_value_ratio",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "debt_to_income_ratio",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "debt_to_income_ratio",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0003
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_term",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "loan_term",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "conforming_loan_limit",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "conforming_loan_limit",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "open-end_line_of_credit",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "open-end_line_of_credit",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "business_or_commercial_purpose",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "business_or_commercial_purpose",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "submission_of_application",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "submission_of_application",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "negative_amortization",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "negative_amortization",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "interest_only_payment",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "interest_only_payment",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "balloon_payment",
+      "outcome": "approved",
+      "n": 30914,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "United Wholesale Mortgage",
+      "field": "balloon_payment",
+      "outcome": "denied",
+      "n": 3131,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_amount",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_amount",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "income",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0008
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "income",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_type",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_type",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "preapproval",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "preapproval",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "total_units",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "total_units",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "property_value",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "property_value",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_to_value_ratio",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_to_value_ratio",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "debt_to_income_ratio",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "debt_to_income_ratio",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_term",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "loan_term",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "conforming_loan_limit",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "conforming_loan_limit",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "open-end_line_of_credit",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "open-end_line_of_credit",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "business_or_commercial_purpose",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "business_or_commercial_purpose",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "submission_of_application",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "submission_of_application",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "negative_amortization",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "negative_amortization",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "interest_only_payment",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "interest_only_payment",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "balloon_payment",
+      "outcome": "approved",
+      "n": 15848,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "field": "balloon_payment",
+      "outcome": "denied",
+      "n": 2496,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_amount",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_amount",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "income",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0318
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "income",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0166
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_type",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_type",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "preapproval",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "preapproval",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "total_units",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "total_units",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "property_value",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0009
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "property_value",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0439
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_to_value_ratio",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0047
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_to_value_ratio",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0998
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "debt_to_income_ratio",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0035
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "debt_to_income_ratio",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0408
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_term",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "loan_term",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "conforming_loan_limit",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "conforming_loan_limit",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "open-end_line_of_credit",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "open-end_line_of_credit",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "business_or_commercial_purpose",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "business_or_commercial_purpose",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "submission_of_application",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "submission_of_application",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "negative_amortization",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "negative_amortization",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "interest_only_payment",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "interest_only_payment",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "balloon_payment",
+      "outcome": "approved",
+      "n": 5789,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "field": "balloon_payment",
+      "outcome": "denied",
+      "n": 661,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_amount",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_amount",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "income",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "income",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_type",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_type",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "preapproval",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "preapproval",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "total_units",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "total_units",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "property_value",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0056
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "property_value",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0539
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_to_value_ratio",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0056
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_to_value_ratio",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0539
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "debt_to_income_ratio",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "debt_to_income_ratio",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0108
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_term",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "loan_term",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "conforming_loan_limit",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "conforming_loan_limit",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "open-end_line_of_credit",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "open-end_line_of_credit",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "business_or_commercial_purpose",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "business_or_commercial_purpose",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "submission_of_application",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "submission_of_application",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "negative_amortization",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "negative_amortization",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "interest_only_payment",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "interest_only_payment",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "balloon_payment",
+      "outcome": "approved",
+      "n": 4666,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Wells Fargo",
+      "field": "balloon_payment",
+      "outcome": "denied",
+      "n": 649,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_amount",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_amount",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "income",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0117
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "income",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0031
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_type",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_type",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "preapproval",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "preapproval",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "total_units",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "total_units",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "property_value",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0114
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "property_value",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0602
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_to_value_ratio",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0114
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_to_value_ratio",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0602
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "debt_to_income_ratio",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0002
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "debt_to_income_ratio",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_term",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "loan_term",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "conforming_loan_limit",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "conforming_loan_limit",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "open-end_line_of_credit",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "open-end_line_of_credit",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "business_or_commercial_purpose",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "business_or_commercial_purpose",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "submission_of_application",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "submission_of_application",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "negative_amortization",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "negative_amortization",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "interest_only_payment",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "interest_only_payment",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "balloon_payment",
+      "outcome": "approved",
+      "n": 4460,
+      "missing_rate": 0.0
+    },
+    {
+      "client_label": "Bank of America",
+      "field": "balloon_payment",
+      "outcome": "denied",
+      "n": 648,
+      "missing_rate": 0.0
+    }
+  ]
+}

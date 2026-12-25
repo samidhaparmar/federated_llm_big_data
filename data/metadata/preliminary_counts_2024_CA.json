@@ -1,0 +1,228 @@
+{
+  "retrieved_at_utc": "2026-12-25T13:31:27.908911+00:00",
+  "scope": "2024 California home purchase, action codes 1/2/3; BEFORE first-lien, occupancy and dwelling filters",
+  "queries": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/aggregations?years=2024&states=CA&leis=549300HW662MN1WU8550&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "response": {
+        "parameters": {
+          "state": "CA",
+          "lei": "549300HW662MN1WU8550",
+          "actions_taken": "1,2,3",
+          "loan_purposes": "1"
+        },
+        "aggregations": [
+          {
+            "count": 3678,
+            "sum": 2177070000.0,
+            "actions_taken": "3",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 412,
+            "sum": 240670000.0,
+            "actions_taken": "2",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 33477,
+            "sum": 19389545000.0,
+            "actions_taken": "1",
+            "loan_purposes": "1"
+          }
+        ],
+        "servedFrom": "cache"
+      }
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/aggregations?years=2024&states=CA&leis=549300FGXN1K3HLB1R50&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "response": {
+        "parameters": {
+          "state": "CA",
+          "lei": "549300FGXN1K3HLB1R50",
+          "actions_taken": "1,2,3",
+          "loan_purposes": "1"
+        },
+        "aggregations": [
+          {
+            "count": 2878,
+            "sum": 1793750000.0,
+            "actions_taken": "3",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 198,
+            "sum": 109140000.0,
+            "actions_taken": "2",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 17444,
+            "sum": 10834940000.0,
+            "actions_taken": "1",
+            "loan_purposes": "1"
+          }
+        ],
+        "servedFrom": "cache"
+      }
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/aggregations?years=2024&states=CA&leis=7H6GLXDRUGQFU57RNE97&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "response": {
+        "parameters": {
+          "state": "CA",
+          "lei": "7H6GLXDRUGQFU57RNE97",
+          "actions_taken": "1,2,3",
+          "loan_purposes": "1"
+        },
+        "aggregations": [
+          {
+            "count": 793,
+            "sum": 1047505000.0,
+            "actions_taken": "3",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 147,
+            "sum": 167085000.0,
+            "actions_taken": "2",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 6948,
+            "sum": 7127450000.0,
+            "actions_taken": "1",
+            "loan_purposes": "1"
+          }
+        ],
+        "servedFrom": "cache"
+      }
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/aggregations?years=2024&states=CA&leis=KB1H1DSPRFMYMCUFXT09&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "response": {
+        "parameters": {
+          "state": "CA",
+          "lei": "KB1H1DSPRFMYMCUFXT09",
+          "actions_taken": "1,2,3",
+          "loan_purposes": "1"
+        },
+        "aggregations": [
+          {
+            "count": 758,
+            "sum": 804940000.0,
+            "actions_taken": "3",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 27,
+            "sum": 42275000.0,
+            "actions_taken": "2",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 5131,
+            "sum": 9748275000.0,
+            "actions_taken": "1",
+            "loan_purposes": "1"
+          }
+        ],
+        "servedFrom": "cache"
+      }
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/aggregations?years=2024&states=CA&leis=B4TYDEB6GKMZO031MB27&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "response": {
+        "parameters": {
+          "state": "CA",
+          "lei": "B4TYDEB6GKMZO031MB27",
+          "actions_taken": "1,2,3",
+          "loan_purposes": "1"
+        },
+        "aggregations": [
+          {
+            "count": 1241,
+            "sum": 702125000.0,
+            "actions_taken": "3",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 510,
+            "sum": 563430000.0,
+            "actions_taken": "2",
+            "loan_purposes": "1"
+          },
+          {
+            "count": 4737,
+            "sum": 5356115000.0,
+            "actions_taken": "1",
+            "loan_purposes": "1"
+          }
+        ],
+        "servedFrom": "cache"
+      }
+    }
+  ],
+  "counts": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "originated_1": 33477,
+      "approved_not_accepted_2": 412,
+      "approved_total": 33889,
+      "denied_3": 3678,
+      "eligible_preliminary_total": 37567,
+      "preliminary_denial_rate": 0.0979
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "originated_1": 17444,
+      "approved_not_accepted_2": 198,
+      "approved_total": 17642,
+      "denied_3": 2878,
+      "eligible_preliminary_total": 20520,
+      "preliminary_denial_rate": 0.1403
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "originated_1": 6948,
+      "approved_not_accepted_2": 147,
+      "approved_total": 7095,
+      "denied_3": 793,
+      "eligible_preliminary_total": 7888,
+      "preliminary_denial_rate": 0.1005
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "originated_1": 5131,
+      "approved_not_accepted_2": 27,
+      "approved_total": 5158,
+      "denied_3": 758,
+      "eligible_preliminary_total": 5916,
+      "preliminary_denial_rate": 0.1281
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "originated_1": 4737,
+      "approved_not_accepted_2": 510,
+      "approved_total": 5247,
+      "denied_3": 1241,
+      "eligible_preliminary_total": 6488,
+      "preliminary_denial_rate": 0.1913
+    }
+  ]
+}

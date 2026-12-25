@@ -1,0 +1,60 @@
+{
+  "status": "frozen_for_baseline_training",
+  "data_source": "FFIEC HMDA Data Browser public 2024 loan/application records",
+  "activity_year": 2024,
+  "state_code": "CA",
+  "cohort_filters": {
+    "loan_purpose": "1",
+    "action_taken_in": ["1", "2", "3"],
+    "lien_status": "1",
+    "occupancy_type": "1",
+    "derived_dwelling_category": "Single Family (1-4 Units):Site-Built"
+  },
+  "target": {
+    "name": "target_denied",
+    "positive_action_codes": ["3"],
+    "negative_action_codes": ["1", "2"]
+  },
+  "clients": {
+    "United Wholesale Mortgage": "549300HW662MN1WU8550",
+    "Rocket Mortgage": "549300FGXN1K3HLB1R50",
+    "JPMorgan Chase": "7H6GLXDRUGQFU57RNE97",
+    "Wells Fargo": "KB1H1DSPRFMYMCUFXT09",
+    "Bank of America": "B4TYDEB6GKMZO031MB27"
+  },
+  "minimum_per_client": {
+    "approved": 500,
+    "denied": 200
+  },
+  "primary_predictor_fields": [
+    "loan_amount",
+    "income",
+    "loan_type",
+    "preapproval",
+    "total_units",
+    "loan_term",
+    "conforming_loan_limit"
+  ],
+  "withheld_underwriting_fields": [
+    "property_value",
+    "loan_to_value_ratio",
+    "debt_to_income_ratio"
+  ],
+  "audit_only_fields": [
+    "derived_race",
+    "derived_ethnicity",
+    "derived_sex",
+    "ageapplicant"
+  ],
+  "missing_codes": ["", "NA", "Exempt", "N/A"],
+  "core_field_max_missing_rate": 0.05,
+  "core_field_max_outcome_missing_gap": 0.02,
+  "split": {
+    "train_fraction": 0.70,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "stratify_by": "target_denied",
+    "seeds": [17, 29, 43]
+  },
+  "primary_metric": "unweighted_mean_client_test_auroc"
+}

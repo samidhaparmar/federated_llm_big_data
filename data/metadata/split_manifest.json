@@ -1,0 +1,460 @@
+{
+  "created_at_utc": "2026-12-25T13:32:08.695732+00:00",
+  "design_path": "config/study_design.json",
+  "design_sha256": "a93aeed9c6aa4359fa8c321bcf4563efab38950d6caa4f98b31ff5d8358b74ac",
+  "audit_path": "data/metadata/loan_level_audit.json",
+  "cohort_files": [
+    {
+      "lei": "549300HW662MN1WU8550",
+      "path": "data/processed/cohort/549300HW662MN1WU8550.parquet",
+      "sha256": "2645099e7f597462beaefa13f481fc79bff5e9bb9db9ca4a97ab633710303d4b"
+    },
+    {
+      "lei": "549300FGXN1K3HLB1R50",
+      "path": "data/processed/cohort/549300FGXN1K3HLB1R50.parquet",
+      "sha256": "f7de64256ac0df5bd6a1c534e69acaf268295ac59d3aed1a6070db7350131174"
+    },
+    {
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "path": "data/processed/cohort/7H6GLXDRUGQFU57RNE97.parquet",
+      "sha256": "52f27201eb8527c5eb56b16b7f16e52e32cd4edd7b602ccdb99c266273eab1a2"
+    },
+    {
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "path": "data/processed/cohort/KB1H1DSPRFMYMCUFXT09.parquet",
+      "sha256": "4e076b167fa64d5f9d9d7bb745e2cd56acb6406165f50859bbf4c286f66155fb"
+    },
+    {
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "path": "data/processed/cohort/B4TYDEB6GKMZO031MB27.parquet",
+      "sha256": "3fed8b3fd47542780441197706ec97ef446e4d2ac1e737648ad5cb42f8d9cf4f"
+    }
+  ],
+  "split_files": [
+    {
+      "seed": 17,
+      "path": "data/processed/splits/seed_17.csv",
+      "rows": 69262,
+      "sha256": "de9e3b0851f5ee31e99984702b06fbba99d4d8b5fa90122f0e2de2b045779b5c"
+    },
+    {
+      "seed": 29,
+      "path": "data/processed/splits/seed_29.csv",
+      "rows": 69262,
+      "sha256": "25773ab0f67c3cce389748a49becc82587396ad5f96df0aab6031aec8de55d42"
+    },
+    {
+      "seed": 43,
+      "path": "data/processed/splits/seed_43.csv",
+      "rows": 69262,
+      "sha256": "7b8bae28754624f92d57668643ca1d071f0ee764df4abeb2779e9eba7378d241"
+    }
+  ],
+  "split_summary": [
+    {
+      "seed": 17,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "train",
+      "approved": 21639,
+      "denied": 2192,
+      "rows": 23831
+    },
+    {
+      "seed": 17,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "validation",
+      "approved": 4638,
+      "denied": 469,
+      "rows": 5107
+    },
+    {
+      "seed": 17,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "test",
+      "approved": 4637,
+      "denied": 470,
+      "rows": 5107
+    },
+    {
+      "seed": 17,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "train",
+      "approved": 11093,
+      "denied": 1747,
+      "rows": 12840
+    },
+    {
+      "seed": 17,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "validation",
+      "approved": 2378,
+      "denied": 374,
+      "rows": 2752
+    },
+    {
+      "seed": 17,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "test",
+      "approved": 2377,
+      "denied": 375,
+      "rows": 2752
+    },
+    {
+      "seed": 17,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "train",
+      "approved": 4052,
+      "denied": 463,
+      "rows": 4515
+    },
+    {
+      "seed": 17,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "validation",
+      "approved": 868,
+      "denied": 99,
+      "rows": 967
+    },
+    {
+      "seed": 17,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "test",
+      "approved": 869,
+      "denied": 99,
+      "rows": 968
+    },
+    {
+      "seed": 17,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "train",
+      "approved": 3266,
+      "denied": 454,
+      "rows": 3720
+    },
+    {
+      "seed": 17,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "validation",
+      "approved": 700,
+      "denied": 97,
+      "rows": 797
+    },
+    {
+      "seed": 17,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "test",
+      "approved": 700,
+      "denied": 98,
+      "rows": 798
+    },
+    {
+      "seed": 17,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "train",
+      "approved": 3121,
+      "denied": 454,
+      "rows": 3575
+    },
+    {
+      "seed": 17,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "validation",
+      "approved": 669,
+      "denied": 97,
+      "rows": 766
+    },
+    {
+      "seed": 17,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "test",
+      "approved": 670,
+      "denied": 97,
+      "rows": 767
+    },
+    {
+      "seed": 29,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "train",
+      "approved": 21639,
+      "denied": 2192,
+      "rows": 23831
+    },
+    {
+      "seed": 29,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "validation",
+      "approved": 4637,
+      "denied": 470,
+      "rows": 5107
+    },
+    {
+      "seed": 29,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "test",
+      "approved": 4638,
+      "denied": 469,
+      "rows": 5107
+    },
+    {
+      "seed": 29,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "train",
+      "approved": 11093,
+      "denied": 1747,
+      "rows": 12840
+    },
+    {
+      "seed": 29,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "validation",
+      "approved": 2377,
+      "denied": 375,
+      "rows": 2752
+    },
+    {
+      "seed": 29,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "test",
+      "approved": 2378,
+      "denied": 374,
+      "rows": 2752
+    },
+    {
+      "seed": 29,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "train",
+      "approved": 4052,
+      "denied": 463,
+      "rows": 4515
+    },
+    {
+      "seed": 29,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "validation",
+      "approved": 868,
+      "denied": 99,
+      "rows": 967
+    },
+    {
+      "seed": 29,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "test",
+      "approved": 869,
+      "denied": 99,
+      "rows": 968
+    },
+    {
+      "seed": 29,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "train",
+      "approved": 3266,
+      "denied": 454,
+      "rows": 3720
+    },
+    {
+      "seed": 29,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "validation",
+      "approved": 700,
+      "denied": 97,
+      "rows": 797
+    },
+    {
+      "seed": 29,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "test",
+      "approved": 700,
+      "denied": 98,
+      "rows": 798
+    },
+    {
+      "seed": 29,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "train",
+      "approved": 3121,
+      "denied": 454,
+      "rows": 3575
+    },
+    {
+      "seed": 29,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "validation",
+      "approved": 669,
+      "denied": 97,
+      "rows": 766
+    },
+    {
+      "seed": 29,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "test",
+      "approved": 670,
+      "denied": 97,
+      "rows": 767
+    },
+    {
+      "seed": 43,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "train",
+      "approved": 21639,
+      "denied": 2192,
+      "rows": 23831
+    },
+    {
+      "seed": 43,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "validation",
+      "approved": 4638,
+      "denied": 469,
+      "rows": 5107
+    },
+    {
+      "seed": 43,
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "split": "test",
+      "approved": 4637,
+      "denied": 470,
+      "rows": 5107
+    },
+    {
+      "seed": 43,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "train",
+      "approved": 11093,
+      "denied": 1747,
+      "rows": 12840
+    },
+    {
+      "seed": 43,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "validation",
+      "approved": 2378,
+      "denied": 374,
+      "rows": 2752
+    },
+    {
+      "seed": 43,
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "split": "test",
+      "approved": 2377,
+      "denied": 375,
+      "rows": 2752
+    },
+    {
+      "seed": 43,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "train",
+      "approved": 4052,
+      "denied": 463,
+      "rows": 4515
+    },
+    {
+      "seed": 43,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "validation",
+      "approved": 868,
+      "denied": 99,
+      "rows": 967
+    },
+    {
+      "seed": 43,
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "split": "test",
+      "approved": 869,
+      "denied": 99,
+      "rows": 968
+    },
+    {
+      "seed": 43,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "train",
+      "approved": 3266,
+      "denied": 454,
+      "rows": 3720
+    },
+    {
+      "seed": 43,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "validation",
+      "approved": 700,
+      "denied": 97,
+      "rows": 797
+    },
+    {
+      "seed": 43,
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "split": "test",
+      "approved": 700,
+      "denied": 98,
+      "rows": 798
+    },
+    {
+      "seed": 43,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "train",
+      "approved": 3121,
+      "denied": 454,
+      "rows": 3575
+    },
+    {
+      "seed": 43,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "validation",
+      "approved": 669,
+      "denied": 97,
+      "rows": 766
+    },
+    {
+      "seed": 43,
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "split": "test",
+      "approved": 670,
+      "denied": 97,
+      "rows": 767
+    }
+  ]
+}

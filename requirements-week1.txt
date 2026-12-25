@@ -1,0 +1,10 @@
+# Python 3.12 notebook environment for HMDA data preparation.
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+pyarrow>=17,<24
+requests>=2.32,<3
+jupyterlab>=4,<5
+ipykernel>=6,<8
+nbformat>=5,<6
+nbclient>=0.10,<1

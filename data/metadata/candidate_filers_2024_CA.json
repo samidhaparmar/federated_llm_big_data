@@ -1,0 +1,37 @@
+{
+  "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/filers?years=2024&states=CA",
+  "retrieved_at_utc": "2026-12-25T13:31:26.822447+00:00",
+  "scope": "2024 California filer list; all record types and outcomes",
+  "candidate_institutions": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "official_filer_name": "UNITED SHORE FINANCIAL SERVICES, LLC",
+      "lei": "549300HW662MN1WU8550",
+      "all_2024_CA_records": 76446
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "official_filer_name": "Rocket Mortgage, LLC",
+      "lei": "549300FGXN1K3HLB1R50",
+      "all_2024_CA_records": 51530
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "official_filer_name": "JPMorgan Chase Bank, National Association",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "all_2024_CA_records": 18189
+    },
+    {
+      "client_label": "Wells Fargo",
+      "official_filer_name": "Wells Fargo Bank, National Association",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "all_2024_CA_records": 14334
+    },
+    {
+      "client_label": "Bank of America",
+      "official_filer_name": "Bank of America, National Association",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "all_2024_CA_records": 40403
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "description": "2024 CA HMDA home-purchase actions 1,2,3; before strict cohort filters",
+  "sources": [
+    {
+      "client_label": "United Wholesale Mortgage",
+      "lei": "549300HW662MN1WU8550",
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=CA&leis=549300HW662MN1WU8550&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "local_path": "data/raw/hmda_2024_CA_549300HW662MN1WU8550_purchase_actions123.csv",
+      "retrieved_or_verified_at_utc": "2026-12-25T13:31:29.206486+00:00",
+      "bytes": 14285494,
+      "sha256": "e1be811fd7dfcf9330f971bcbfac59e3905000e2b331c5d0dc7aa546bee5a78a"
+    },
+    {
+      "client_label": "Rocket Mortgage",
+      "lei": "549300FGXN1K3HLB1R50",
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=CA&leis=549300FGXN1K3HLB1R50&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "local_path": "data/raw/hmda_2024_CA_549300FGXN1K3HLB1R50_purchase_actions123.csv",
+      "retrieved_or_verified_at_utc": "2026-12-25T13:31:29.219255+00:00",
+      "bytes": 7743684,
+      "sha256": "644b32338d1a5ad1f9a769d7084a484b3705a94bbf32a696a8509d347899ba1e"
+    },
+    {
+      "client_label": "JPMorgan Chase",
+      "lei": "7H6GLXDRUGQFU57RNE97",
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=CA&leis=7H6GLXDRUGQFU57RNE97&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "local_path": "data/raw/hmda_2024_CA_7H6GLXDRUGQFU57RNE97_purchase_actions123.csv",
+      "retrieved_or_verified_at_utc": "2026-12-25T13:31:29.226804+00:00",
+      "bytes": 3005962,
+      "sha256": "2821c9456a252642d2b5bf0d2416dbc78976d84fdc76f1ddb35b67418182bb0a"
+    },
+    {
+      "client_label": "Wells Fargo",
+      "lei": "KB1H1DSPRFMYMCUFXT09",
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=CA&leis=KB1H1DSPRFMYMCUFXT09&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "local_path": "data/raw/hmda_2024_CA_KB1H1DSPRFMYMCUFXT09_purchase_actions123.csv",
+      "retrieved_or_verified_at_utc": "2026-12-25T13:31:29.230243+00:00",
+      "bytes": 2277164,
+      "sha256": "9701a13289e978e87e695bbdeb82e11139dc81019e906142da0c937ba31532c0"
+    },
+    {
+      "client_label": "Bank of America",
+      "lei": "B4TYDEB6GKMZO031MB27",
+      "source_url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?years=2024&states=CA&leis=B4TYDEB6GKMZO031MB27&loan_purposes=1&actions_taken=1%2C2%2C3",
+      "local_path": "data/raw/hmda_2024_CA_B4TYDEB6GKMZO031MB27_purchase_actions123.csv",
+      "retrieved_or_verified_at_utc": "2026-12-25T13:31:29.233074+00:00",
+      "bytes": 2483894,
+      "sha256": "4dc296e173a684d8a81036cc952a1d0287fb7f77e8e185a67963353ab90e21b9"
+    }
+  ]
+}

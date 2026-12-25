@@ -1,0 +1,81 @@
+client_label,field,approved,denied,gap_denied_minus_approved
+Bank of America,balloon_payment,0.0,0.0,0.0
+Bank of America,business_or_commercial_purpose,0.0,0.0,0.0
+Bank of America,conforming_loan_limit,0.0,0.0,0.0
+Bank of America,debt_to_income_ratio,0.0002,0.0,-0.0002
+Bank of America,income,0.0117,0.0031,-0.0086
+Bank of America,interest_only_payment,0.0,0.0,0.0
+Bank of America,loan_amount,0.0,0.0,0.0
+Bank of America,loan_term,0.0,0.0,0.0
+Bank of America,loan_to_value_ratio,0.0114,0.0602,0.0488
+Bank of America,loan_type,0.0,0.0,0.0
+Bank of America,negative_amortization,0.0,0.0,0.0
+Bank of America,open-end_line_of_credit,0.0,0.0,0.0
+Bank of America,preapproval,0.0,0.0,0.0
+Bank of America,property_value,0.0114,0.0602,0.0488
+Bank of America,submission_of_application,0.0,0.0,0.0
+Bank of America,total_units,0.0,0.0,0.0
+JPMorgan Chase,balloon_payment,0.0,0.0,0.0
+JPMorgan Chase,business_or_commercial_purpose,0.0,0.0,0.0
+JPMorgan Chase,conforming_loan_limit,0.0,0.0,0.0
+JPMorgan Chase,debt_to_income_ratio,0.0035,0.0408,0.0373
+JPMorgan Chase,income,0.0318,0.0166,-0.0152
+JPMorgan Chase,interest_only_payment,0.0,0.0,0.0
+JPMorgan Chase,loan_amount,0.0,0.0,0.0
+JPMorgan Chase,loan_term,0.0,0.0,0.0
+JPMorgan Chase,loan_to_value_ratio,0.0047,0.0998,0.0951
+JPMorgan Chase,loan_type,0.0,0.0,0.0
+JPMorgan Chase,negative_amortization,0.0,0.0,0.0
+JPMorgan Chase,open-end_line_of_credit,0.0,0.0,0.0
+JPMorgan Chase,preapproval,0.0,0.0,0.0
+JPMorgan Chase,property_value,0.0009,0.0439,0.043
+JPMorgan Chase,submission_of_application,0.0,0.0,0.0
+JPMorgan Chase,total_units,0.0,0.0,0.0
+Rocket Mortgage,balloon_payment,0.0,0.0,0.0
+Rocket Mortgage,business_or_commercial_purpose,0.0,0.0,0.0
+Rocket Mortgage,conforming_loan_limit,0.0,0.0,0.0
+Rocket Mortgage,debt_to_income_ratio,0.0,0.0,0.0
+Rocket Mortgage,income,0.0008,0.0,-0.0008
+Rocket Mortgage,interest_only_payment,0.0,0.0,0.0
+Rocket Mortgage,loan_amount,0.0,0.0,0.0
+Rocket Mortgage,loan_term,0.0,0.0,0.0
+Rocket Mortgage,loan_to_value_ratio,0.0,0.0,0.0
+Rocket Mortgage,loan_type,0.0,0.0,0.0
+Rocket Mortgage,negative_amortization,0.0,0.0,0.0
+Rocket Mortgage,open-end_line_of_credit,0.0,0.0,0.0
+Rocket Mortgage,preapproval,0.0,0.0,0.0
+Rocket Mortgage,property_value,0.0,0.0,0.0
+Rocket Mortgage,submission_of_application,0.0,0.0,0.0
+Rocket Mortgage,total_units,0.0,0.0,0.0
+United Wholesale Mortgage,balloon_payment,0.0,0.0,0.0
+United Wholesale Mortgage,business_or_commercial_purpose,0.0,0.0,0.0
+United Wholesale Mortgage,conforming_loan_limit,0.0,0.0,0.0
+United Wholesale Mortgage,debt_to_income_ratio,0.0,0.0003,0.0003
+United Wholesale Mortgage,income,0.0,0.0,0.0
+United Wholesale Mortgage,interest_only_payment,0.0,0.0,0.0
+United Wholesale Mortgage,loan_amount,0.0,0.0,0.0
+United Wholesale Mortgage,loan_term,0.0,0.0,0.0
+United Wholesale Mortgage,loan_to_value_ratio,0.0,0.0,0.0
+United Wholesale Mortgage,loan_type,0.0,0.0,0.0
+United Wholesale Mortgage,negative_amortization,0.0,0.0,0.0
+United Wholesale Mortgage,open-end_line_of_credit,0.0,0.0,0.0
+United Wholesale Mortgage,preapproval,0.0,0.0,0.0
+United Wholesale Mortgage,property_value,0.0,0.0,0.0
+United Wholesale Mortgage,submission_of_application,0.0,0.0,0.0
+United Wholesale Mortgage,total_units,0.0,0.0,0.0
+Wells Fargo,balloon_payment,0.0,0.0,0.0
+Wells Fargo,business_or_commercial_purpose,0.0,0.0,0.0
+Wells Fargo,conforming_loan_limit,0.0,0.0,0.0
+Wells Fargo,debt_to_income_ratio,0.0,0.0108,0.0108
+Wells Fargo,income,0.0,0.0,0.0
+Wells Fargo,interest_only_payment,0.0,0.0,0.0
+Wells Fargo,loan_amount,0.0,0.0,0.0
+Wells Fargo,loan_term,0.0,0.0,0.0
+Wells Fargo,loan_to_value_ratio,0.0056,0.0539,0.0483
+Wells Fargo,loan_type,0.0,0.0,0.0
+Wells Fargo,negative_amortization,0.0,0.0,0.0
+Wells Fargo,open-end_line_of_credit,0.0,0.0,0.0
+Wells Fargo,preapproval,0.0,0.0,0.0
+Wells Fargo,property_value,0.0056,0.0539,0.0483
+Wells Fargo,submission_of_application,0.0,0.0,0.0
+Wells Fargo,total_units,0.0,0.0,0.0
