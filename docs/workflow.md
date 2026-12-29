@@ -1,6 +1,6 @@
 # Project workflow
 
-This diagram follows the [frozen experiment protocol](experiment_protocol.md). **Weeks 1 and 2 are complete.** Feature generation, selection and final evaluation are planned.
+This diagram follows the [frozen experiment protocol](experiment_protocol.md). **Weeks 1–3 are complete.** See the [Week 3 results](week3_selection.md). Matched FedAvg comparisons and final evaluation remain for Week 4.
 
 ```mermaid
 flowchart TB
@@ -22,9 +22,9 @@ flowchart TB
         F0["F0 · FedAvg baseline<br/>original fields"]
     end
 
-    subgraph W3["Week 3 · local LLM proposals and global selection"]
+    subgraph W3["Week 3 · local LLM proposals and global selection — complete"]
         P["Each client builds a common prompt<br/>field descriptions + training-only summaries"]
-        L["Local LLM proposes expressions<br/>with meaning, units and economic rationale"]
+        L["Local LLM proposes expressions and hypotheses<br/>Code derives descriptions and units"]
         V["Validate locally<br/>allowed fields, safe operations, duplicates, missingness"]
         K["Structured feature catalogue<br/>expression · rationale · origin · results"]
         U["Coordinator merges valid candidate definitions<br/>and broadcasts them to all clients"]

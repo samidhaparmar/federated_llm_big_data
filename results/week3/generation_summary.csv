@@ -1,0 +1,4 @@
+seed,proposals,distinct,duplicate_fraction,improved_at_least_three,valid_everywhere,mean_pairwise_jaccard,proposal_bytes,reply_bytes,broadcast_bytes,total_bytes,inference_seconds,tokens
+17,50,15,0.7,4,10,0.7333333333333333,837,2768,1695,5300,80.03225466900767,31270
+29,50,12,0.76,2,8,0.793939393939394,841,2197,1430,4468,75.83203620601125,31361
+43,50,12,0.76,3,8,0.8575757575757577,844,2231,1440,4515,70.63489053898957,31349

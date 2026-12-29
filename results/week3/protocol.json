@@ -1,0 +1,72 @@
+{
+  "model": "Qwen3-0.6B-Q8_0",
+  "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "llama_cpp_python": "0.3.38",
+  "sampling": {
+    "temperature": 0.65,
+    "top_p": 0.9,
+    "max_tokens": 60
+  },
+  "prompt_version": "hmda-v1",
+  "symbols": {
+    "A": [
+      "loan amount",
+      "loan_amount",
+      "USD"
+    ],
+    "I": [
+      "annual income",
+      "1000 * income",
+      "USD/year"
+    ],
+    "T": [
+      "loan term",
+      "loan_term",
+      "months"
+    ],
+    "P": [
+      "monthly principal proxy",
+      "loan_amount / loan_term",
+      "USD/month"
+    ],
+    "U": [
+      "unit count",
+      "total_units",
+      "units"
+    ],
+    "FHA": [
+      "FHA",
+      "1[loan_type=2]",
+      "flag"
+    ],
+    "VA": [
+      "VA",
+      "1[loan_type=3]",
+      "flag"
+    ],
+    "J": [
+      "nonconforming loan",
+      "1[conforming_loan_limit=NC]",
+      "flag"
+    ],
+    "M": [
+      "multi-unit property",
+      "1[total_units>1]",
+      "flag"
+    ],
+    "R": [
+      "preapproval request",
+      "1[preapproval=1]",
+      "flag"
+    ]
+  },
+  "operations": [
+    "ratio",
+    "square",
+    "interact"
+  ],
+  "budget": 5,
+  "screen": "Local L2 logistic regression C=1, single-column validation AUROC gain",
+  "screening_seconds": 9.535413792000327,
+  "design_sha256": "a93aeed9c6aa4359fa8c321bcf4563efab38950d6caa4f98b31ff5d8358b74ac"
+}

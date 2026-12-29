@@ -1,0 +1,140 @@
+{
+  "17": {
+    "F2": [
+      "interact(I,FHA)",
+      "interact(I,M)",
+      "interact(A,FHA)",
+      "interact(A,M)",
+      "interact(U,FHA)"
+    ],
+    "F3": {
+      "549300HW662MN1WU8550": [
+        "interact(A,FHA)",
+        "interact(I,FHA)",
+        "interact(A,M)",
+        "interact(I,VA)",
+        "interact(A,VA)"
+      ],
+      "549300FGXN1K3HLB1R50": [
+        "interact(I,VA)",
+        "interact(A,VA)",
+        "interact(I,FHA)",
+        "interact(A,FHA)",
+        "interact(A,M)"
+      ],
+      "7H6GLXDRUGQFU57RNE97": [
+        "interact(I,FHA)",
+        "interact(A,FHA)",
+        "interact(I,M)",
+        "interact(A,M)",
+        "interact(A,R)"
+      ],
+      "KB1H1DSPRFMYMCUFXT09": [
+        "interact(A,VA)",
+        "interact(VA,M)",
+        "interact(A,M)",
+        "interact(A,FHA)",
+        "interact(U,FHA)"
+      ],
+      "B4TYDEB6GKMZO031MB27": [
+        "interact(I,M)",
+        "interact(A,M)",
+        "interact(A,FHA)",
+        "interact(A,J)",
+        "interact(I,FHA)"
+      ]
+    }
+  },
+  "29": {
+    "F2": [
+      "interact(A,M)",
+      "interact(I,M)",
+      "interact(U,J)",
+      "interact(U,FHA)",
+      "interact(A,FHA)"
+    ],
+    "F3": {
+      "549300HW662MN1WU8550": [
+        "interact(A,VA)",
+        "interact(VA,J)",
+        "interact(A,J)",
+        "interact(A,M)",
+        "interact(U,J)"
+      ],
+      "549300FGXN1K3HLB1R50": [
+        "interact(A,M)",
+        "interact(I,M)",
+        "interact(VA,M)",
+        "interact(A,VA)",
+        "interact(A,R)"
+      ],
+      "7H6GLXDRUGQFU57RNE97": [
+        "interact(VA,J)",
+        "interact(A,R)",
+        "interact(A,FHA)",
+        "interact(A,M)",
+        "interact(U,FHA)"
+      ],
+      "KB1H1DSPRFMYMCUFXT09": [
+        "interact(A,M)",
+        "interact(A,VA)",
+        "interact(A,FHA)",
+        "interact(VA,M)",
+        "interact(VA,J)"
+      ],
+      "B4TYDEB6GKMZO031MB27": [
+        "interact(A,M)",
+        "interact(U,J)",
+        "interact(A,R)",
+        "interact(U,FHA)",
+        "interact(A,J)"
+      ]
+    }
+  },
+  "43": {
+    "F2": [
+      "interact(A,J)",
+      "interact(A,M)",
+      "interact(U,VA)",
+      "interact(U,FHA)",
+      "interact(A,FHA)"
+    ],
+    "F3": {
+      "549300HW662MN1WU8550": [
+        "interact(A,FHA)",
+        "interact(VA,M)",
+        "interact(A,J)",
+        "interact(A,M)",
+        "interact(U,J)"
+      ],
+      "549300FGXN1K3HLB1R50": [
+        "interact(VA,M)",
+        "interact(A,J)",
+        "interact(A,M)",
+        "interact(U,J)",
+        "interact(VA,R)"
+      ],
+      "7H6GLXDRUGQFU57RNE97": [
+        "interact(A,J)",
+        "interact(U,FHA)",
+        "interact(VA,J)",
+        "interact(A,M)",
+        "interact(A,R)"
+      ],
+      "KB1H1DSPRFMYMCUFXT09": [
+        "interact(A,J)",
+        "interact(VA,M)",
+        "interact(A,VA)",
+        "interact(A,M)",
+        "interact(U,VA)"
+      ],
+      "B4TYDEB6GKMZO031MB27": [
+        "interact(A,M)",
+        "interact(A,FHA)",
+        "interact(A,R)",
+        "interact(A,VA)",
+        "interact(U,M)"
+      ]
+    }
+  }
+}

@@ -23,6 +23,21 @@ After Notebook 03, install the Week 2 packages with `.venv/bin/python -m pip ins
 
 See the [baseline summary](docs/week2_baselines.md) for training settings, results and limitations. Model checkpoints stay in `outputs/week2/` and prepared arrays stay in `data/processed/model_inputs/`.
 
+## Week 3 feature generation and selection
+
+After Week 2, use the same Python 3.12 kernel. On Apple silicon install the local inference package with the Metal wheel index specified in [requirements-week3.txt](requirements-week3.txt).
+
+```bash
+.venv/bin/python -m pip install --only-binary=:all: -r requirements-week3.txt
+```
+
+The [Week 3 lock file](requirements-week3-lock.txt) records the tested environment.
+
+1. [Notebook 06](notebooks/06_local_llm_proposals.ipynb) downloads and verifies a 639 MB Qwen model on first use. It generates proposals locally and caches each response in `data/processed/week3/`. Reruns reuse matching cached calls.
+2. [Notebook 07](notebooks/07_validate_and_select.ipynb) screens the proposals and creates the [catalogue](results/week3/feature_catalogue.csv) and [ordered selections](results/week3/selected_features.json). To repeat scoring without inference, run 07 after 04 with the saved [proposal archive](results/week3/proposals.json) and matching split files. This replay only needs the Week 2 packages.
+
+See the [Week 3 analysis](docs/week3_selection.md) for the selection rules, costs and caveats. Rerunning the notebooks overwrites the corresponding result files. Preserve a copy before changing the settings.
+
 ## Notebook environment
 
 Use Python 3.12 for the project. The Week 1 dependencies are listed in [`requirements-week1.txt`](requirements-week1.txt). From this folder:
