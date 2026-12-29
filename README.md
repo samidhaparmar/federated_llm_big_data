@@ -14,6 +14,15 @@ This course project studies whether features proposed by a **local LLM** and sel
 
 Run the notebooks in numerical order from this repository or the `notebooks/` directory. Notebook 02 downloads public loan-level CSV files into `data/raw/` and saves filtered Parquet files under `data/processed/cohort/`. Notebook 03 writes split assignments under `data/processed/splits/`. Source URLs, hashes, filter counts, missingness tables, and split manifests are under `data/metadata/`. The large data directories are ignored by `.gitignore`.
 
+## Week 2 baselines
+
+After Notebook 03, install the Week 2 packages with `.venv/bin/python -m pip install -r requirements-week2.txt`. For the tested Python 3.12 environment on macOS, use [the Week 2 lock file](requirements-week2-lock.txt) instead. Run both notebooks in order with the Fed Features kernel.
+
+1. [Notebook 04](notebooks/04_preprocessing_and_centralized_baseline.ipynb) fits shared preprocessing on training data and trains C0.
+2. [Notebook 05](notebooks/05_fedavg_baseline.ipynb) runs Flower FedAvg, verifies both checkpoints and exports [validation results](results/week2/).
+
+See the [baseline summary](docs/week2_baselines.md) for training settings, results and limitations. Model checkpoints stay in `outputs/week2/` and prepared arrays stay in `data/processed/model_inputs/`.
+
 ## Notebook environment
 
 Use Python 3.12 for the project. The Week 1 dependencies are listed in [`requirements-week1.txt`](requirements-week1.txt). From this folder:

@@ -1,6 +1,6 @@
 # Project workflow
 
-This diagram follows the [frozen experiment protocol](experiment_protocol.md). **Week 1 is complete.** The model-building and evaluation paths shown below are the planned next stages.
+This diagram follows the [frozen experiment protocol](experiment_protocol.md). **Weeks 1 and 2 are complete.** Feature generation, selection and final evaluation are planned.
 
 ```mermaid
 flowchart TB
@@ -17,7 +17,7 @@ flowchart TB
         S --> T
     end
 
-    subgraph W2["Week 2 · reference and baseline models"]
+    subgraph W2["Week 2 · reference and baseline models — complete"]
         C0["C0 · centralized reference<br/>pooled training rows"]
         F0["F0 · FedAvg baseline<br/>original fields"]
     end

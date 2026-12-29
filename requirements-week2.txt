@@ -1,0 +1,5 @@
+-r requirements-week1.txt
+
+# Federated simulation and the shared logistic model.
+flwr[simulation]>=1.47,<1.48
+torch>=2.4,<3
