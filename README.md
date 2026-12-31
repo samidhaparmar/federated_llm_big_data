@@ -2,6 +2,29 @@
 
 This course project studies whether features proposed by a **local LLM** and selected across lenders improve a federated model of historical mortgage application decisions. Five real 2024 HMDA reporting institutions act as simulated clients on one computer.
 
+## Final results
+
+All four weeks are complete. Start with the [five-page report](docs/final_report.pdf), [workflow](docs/workflow.md) and [aggregate results](results/week4/summary.csv). AUROC gives each lender equal weight and averages three test splits. SD is the sample standard deviation over splits.
+
+| Experiment | Mean AUROC | SD |
+|---|---:|---:|
+| C0 pooled reference | 0.70546 | 0.00934 |
+| F0 original FedAvg | 0.67249 | 0.00060 |
+| F1 five conventional features | 0.66996 | 0.00576 |
+| F2 five globally selected LLM features | 0.66671 | 0.00847 |
+| F3 five features from one lender, averaged across origins | 0.67958 | 0.00352 |
+
+F2 trailed F0 on each split. F3 was the strongest federated approach on average, with performance varying by origin. The splits overlap, so the results are descriptive. All models predict historical decisions.
+
+## Week 4 evaluation and reproduction
+
+1. Set up Python 3.12 and the kernel as described below. Install all four weeks with `.venv/bin/python -m pip install --only-binary=:all: -r requirements-week4-lock.txt` on the tested Apple silicon setup. Run 01 through 07 in order for fresh generation. For a replay using the saved proposals and selections, install Week 2 plus `reportlab==4.4.10` and `pillow==13.0.0`, run 01 through 05, then 07 using the saved proposals or 08 directly using the saved lists. Keep an unmodified copy of the submitted results before rerunning.
+2. [Notebook 08](notebooks/08_final_comparisons.ipynb) reuses the C0 and F0 checkpoints. It trains 27 additional models and checks each Flower aggregation. It freezes weights, thresholds and scaling locally in `outputs/week4/` before loading held-out rows. The sensitivity arms S0 and S2 drop loan amount, term and dependent expressions from F0 and F2.
+3. [Notebook 09](notebooks/09_final_report.ipynb) checks test counts against split assignments, verifies metrics and generates the PDF. Interpretive text describes this run. Review it before reporting new results.
+4. Inspect [paired differences](results/week4/paired.csv), [lender results](results/week4/by_lender.csv), [all origin runs](results/week4/by_seed.csv), [model definitions](results/week4/models.csv), [group audit](results/week4/group_audit.csv) and [training costs](results/week4/costs.csv). F3 in [comparison.csv](results/week4/comparison.csv) averages the five runs within each seed. Its mean threshold is descriptive. Actual thresholds are in the individual run files.
+
+The frozen design calls the audit age field `ageapplicant`. The available HMDA column is `applicant_age`, used only in the group audit. Public downloads and model generation can vary over time. The submission includes aggregate outputs and formula proposals. Raw data, record-level partitions, inference caches and training checkpoints are regenerated locally.
+
 ## Week 1 deliverables
 
 - [Frozen experiment protocol](docs/experiment_protocol.md): research question, cohort, lender list, fields, splits, comparisons, metrics, and privacy scope.

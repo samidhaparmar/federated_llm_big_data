@@ -1,6 +1,6 @@
 # Project workflow
 
-This diagram follows the [frozen experiment protocol](experiment_protocol.md). **Weeks 1–3 are complete.** See the [Week 3 results](week3_selection.md). Matched FedAvg comparisons and final evaluation remain for Week 4.
+This diagram follows the [frozen experiment protocol](experiment_protocol.md). **All four weeks are complete.** See the [selection analysis](week3_selection.md) and [final report](final_report.pdf).
 
 ```mermaid
 flowchart TB
@@ -34,11 +34,12 @@ flowchart TB
         P --> L --> V --> K --> U --> Q --> G --> B
     end
 
-    subgraph W4["Week 4 · matched comparison and report"]
+    subgraph W4["Week 4 · matched comparison and report — complete"]
         F1["F1 · FedAvg + five conventional features"]
         F2["F2 · FedAvg + five globally selected LLM features"]
         F3["F3 · FedAvg + five features<br/>selected by one origin client"]
-        E["Evaluate C0 and F0–F3 on the same<br/>reserved test rows for each seed"]
+        SENS["S0 and S2 · omit amount, term and dependent inputs"]
+        E["Evaluate C0, F0–F3 and sensitivity models on the same<br/>reserved test rows for each seed"]
         R["Report per-lender and mean AUROC<br/>other metrics · feature consistency<br/>runtime · communication · privacy limits"]
         E --> R
     end
@@ -51,6 +52,9 @@ flowchart TB
     K -->|one origin client selects; server broadcasts| F3
     B --> F2
     C0 --> E
+    F0 --> SENS
+    F2 --> SENS
+    SENS --> E
     F0 --> E
     F1 --> E
     F2 --> E
